@@ -62,7 +62,7 @@ jobs:
         id: commit
         run: echo "sha=$(git -C upstream rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         if: steps.select.outputs.tag != ''
         with:
           go-version-file: upstream/go.mod
